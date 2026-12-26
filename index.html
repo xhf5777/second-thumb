@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Second Thumb · Touch input lab</title>
+  <link rel="icon" href="web/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="web/page.css">
+</head>
+<body>
+  <header>
+    <h1><img src="web/mark.svg" alt="" width="42" height="42">Second <em>Thumb</em></h1>
+    <div class="modes" role="group" aria-label="Test mode">
+      <button id="replay" aria-pressed="true">Replay</button>
+      <button id="live" aria-pressed="false">Live test</button>
+    </div>
+    <div class="files">
+      <input type="file" accept=".json,application/json" id="pick" hidden>
+      <button id="open">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18V5h7l3 3h8v3M2 19l3-8h17l-3 8Z"/></svg>Open<span> trace</span>
+      </button>
+      <button id="save">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Save<span> trace</span>
+      </button>
+    </div>
+  </header>
+  <p id="error" role="alert" hidden></p>
+  <noscript>This lab needs JavaScript. The examples and guides are readable from disk.</noscript>
+  <main>
+    <section class="rig" aria-label="Engine outputs">
+      <div id="sea" data-state="PS">
+        <div class="switch" role="group" aria-label="Which engines to show">
+          <button id="seen" aria-pressed="true">Recorded</button>
+          <button id="expected" aria-pressed="false">Expected</button>
+        </div>
+        <div class="craft" aria-hidden="true">
+          <svg viewBox="0 0 240 240" class="wake">
+            <defs>
+              <g id="jet" fill="none" stroke-linecap="round">
+                <path d="M0 3Q5 32 -4 58T2 120T6 211" stroke="#8fbdaa" opacity=".55" stroke-width="21"/>
+                <path d="M0 4Q-13 52 -5 82T-7 169M1 6Q15 35 4 98T6 189" stroke="#c2d8be" stroke-width="9" stroke-dasharray="3 9 10 4 16 7"/>
+                <path d="M-3 9L3 69L-2 129M-14 45L-16 90L-27 140L-28 203M12 64L18 132L26 191" stroke="#fcf2d7" stroke-width="4" stroke-dasharray="3 7 11 11 23 9"/>
+                <path d="M-11 26L-29 83L-39 158M15 42L29 90L40 169" stroke="#b6d4c4" stroke-width="3" stroke-dasharray="17 10 4 6 1 9"/>
+              </g>
+            </defs>
+            <use href="#jet" x="90" class="p-wake"/>
+            <use href="#jet" x="150" transform="translate(300 0) scale(-1 1)" class="s-wake"/>
+          </svg>
+          <img src="web/launch.svg" alt="" width="240" height="420" draggable="false">
+        </div>
+        <div class="readout" id="readout">
+          <div><span>Port</span><strong id="portState">Running</strong></div>
+          <div><span>Starboard</span><strong id="starboardState">Running</strong></div>
+        </div>
+      </div>
+      <div id="deck">
+        <div class="rail" id="rail">
+          <button id="prev" aria-label="Previous event"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></button>
+          <div class="counter"><span id="position">4 / 6</span><input id="scrub" type="range" aria-label="Event number" min="1" max="6" value="4"></div>
+          <button id="next" aria-label="Next event"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5l7 7-7 7"/></svg></button>
+        </div>
+        <div id="pads" role="group" aria-label="Hold a pad or use A and D" hidden>
+          <button data-pad="port" id="port" aria-pressed="false"><kbd>A</kbd>Port</button>
+          <button data-pad="starboard" id="starboard" aria-pressed="false"><kbd>D</kbd>Starboard</button>
+        </div>
+      </div>
+      <div id="liveOptions" hidden>
+        <label><input type="checkbox" id="fault">Release port capture on press</label>
+        <button id="reset">Clear</button>
+      </div>
+    </section>
+    <section class="analysis" aria-label="Trace inspector">
+      <div class="choice" id="picker">
+        <h2 id="headline"></h2>
+        <select id="examples" aria-label="Choose a trace"></select>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg>
+      </div>
+      <p id="summary"></p>
+      <div class="tape">
+        <table>
+          <thead><tr><th scope="col">Step</th><th scope="col">Input</th><th scope="col">Expected</th><th scope="col">Recorded</th></tr></thead>
+          <tbody id="events"></tbody>
+        </table>
+      </div>
+      <div id="status" role="status" aria-atomic="true"></div>
+      <div class="actions">
+        <button id="jump">First difference</button>
+        <button id="review" hidden>Replay this trace</button>
+      </div>
+    </section>
+    <section class="guide" id="guide" aria-labelledby="guideTitle">
+      <h2 id="guideTitle"></h2>
+      <div id="guideText"></div>
+    </section>
+  </main>
+  <footer>
+    <span>Second Thumb · Touch input lab</span>
+    <span>Files stay on this device.</span>
+    <a href="README.md">Trace format &amp; verification</a>
+  </footer>
+  <script src="lib/trace.js"></script>
+  <script src="web/examples.js"></script>
+  <script src="web/lab.js"></script>
+</body>
+</html>

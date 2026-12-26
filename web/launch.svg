@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 420" fill="none">
+  <defs>
+    <pattern id="plank" width="8" height="32" patternUnits="userSpaceOnUse"><rect width="8" height="32" fill="#d79559"/><path d="M0 0V32 M4 3V17" stroke="#824129" stroke-opacity=".38"/></pattern>
+    <g id="engine">
+      <path fill="#081f23" d="M-12 0H13L16 31L12 50L-8 51L-16 37Z"/>
+      <path fill="#8aa19a" stroke="#122f2f" stroke-width="2" d="M-16 1H16V14H-16ZM-8 34H8V54H-8Z"/>
+      <path d="M-17 9Q-18 5 -9 4H9Q17 5 17 10V34L10 45H-10L-17 36Z" fill="#253f43" stroke="#0f2526" stroke-width="3"/>
+      <path d="M-15 10H14L12 27L7 36H-10L-15 24Z" fill="#446062"/>
+      <path d="M-14 12V23L-9 32M-10 11H8" stroke="#91a498" stroke-width="2"/>
+      <path d="M-15 27H14" stroke="#faeacf" stroke-width="4"/>
+      <path d="M-8 31H6" stroke="#e14828" stroke-width="3"/>
+      <path d="M-3 9V22M2 9V22" stroke="#24383a" stroke-width="2"/>
+    </g>
+    <g id="half">
+      <path d="M120 9C69 47 38 113 37 209L42 334Q43 366 60 367H121" fill="#0b3033" stroke="#142e2c" stroke-width="4"/>
+      <path d="M120 13C68 57 42 127 42 202L46 332Q48 362 62 362H121" fill="#efe1bc"/>
+      <path d="M120 21C77 52 46 126 46 204L51 330Q51 355 63 355H121" fill="#c34025"/>
+      <path d="M120 31C78 77 52 133 52 201L58 335Q59 348 67 348H121" fill="#f35732"/>
+      <path d="M57 223L62 318Q63 336 76 337H121V76Q64 115 57 223Z" fill="#f6eacc"/>
+      <path d="M119 35C89 70 77 95 71 116L86 138H121" fill="#f9eccd"/>
+      <path d="M119 44C102 62 87 94 83 108L94 128H121" fill="url(#plank)" stroke="#793d27" stroke-width="2"/>
+      <path d="M121 119H97L88 147L65 205L70 314H121" fill="url(#plank)" stroke="#743c29" stroke-width="3"/>
+      <path d="M120 31Q69 76 59 161L58 216" stroke="#37483d" stroke-width="5"/>
+      <path d="M120 30Q68 76 58 160L57 215M93 64L99 70M70 110L77 114M60 167L68 168" stroke="#f5e4c4" stroke-width="3"/>
+      <path d="M52 234L56 286M52 242L58 245M52 278L59 281" stroke="#243c37" stroke-width="3"/>
+      <path d="M48 220L49 254M50 261L51 287" stroke="#faf1d6" stroke-width="5"/>
+      <path d="M42 217H48V239H43ZM45 291H51V311H45Z" fill="#122f2c"/>
+    </g>
+    <g id="seat">
+      <rect x="-17" width="34" height="30" rx="7" fill="#593324"/>
+      <rect x="-17" y="-4" width="34" height="29" rx="7" fill="#f8e0b6" stroke="#934d34" stroke-width="1.8"/>
+      <path d="M-13 1V16H13V1" stroke="#e35e32" stroke-width="4"/>
+      <path d="M-11 21H12" stroke="#fff3de" stroke-width="4"/>
+    </g>
+  </defs>
+  <path d="M128 13Q230 88 211 330Q210 383 184 389H75Q47 385 47 312Q32 83 128 13" fill="#031a1c" opacity=".34"/>
+  <use href="#half"/>
+  <use href="#half" transform="translate(240) scale(-1 1)"/>
+  <path d="M120 29V89" stroke="#2d3930" stroke-width="3"/>
+  <rect x="112" y="43" width="16" height="32" rx="7" fill="#faf1da" stroke="#392c22" stroke-width="2"/>
+  <circle cx="120" cy="49" r="3" fill="#c7422a"/>
+  <path d="M69 154Q120 126 171 154L176 232H64Z" fill="#112d2e" opacity=".88"/>
+  <path d="M73 150Q120 122 167 150L173 194L67 194Z" fill="#507670" stroke="#faf3d0" stroke-width="4"/>
+  <path d="M84 148L116 139L82 170ZM111 181L148 142L161 152L137 179Z" fill="#abc0a8" opacity=".62"/>
+  <path d="M120 137V177M73 150V183M167 150V183" stroke="#f7ecd0" stroke-width="3"/>
+  <path d="M73 171H167V216H73Z" fill="#d75532" stroke="#162d2a" stroke-width="2"/>
+  <path d="M77 180H162V209H77Z" fill="#f8d9a6"/>
+  <path d="M85 188H115V203H85Z" fill="#28453e"/>
+  <path d="M89 192H111" stroke="#9eb9a0" stroke-width="2"/>
+  <circle cx="146" cy="203" r="10" stroke="#26362c" stroke-width="3"/>
+  <path d="M137 203H155M146 203V212" stroke="#26362c" stroke-width="2"/>
+  <use href="#seat" x="98" y="229"/><use href="#seat" x="142" y="229"/>
+  <rect x="74" y="273" width="92" height="44" rx="4" fill="#f8ebce" stroke="#743d28" stroke-width="2"/>
+  <path d="M82 285H159M82 293H159M82 301H159" stroke="#c89868" stroke-width="2"/>
+  <path d="M68 266H77V307H68ZM163 266H172V307H163Z" fill="#15302e"/>
+  <circle cx="78" cy="292" r="16" fill="#17352e" opacity=".4"/>
+  <circle cx="76" cy="288" r="13" stroke="#db4121" stroke-width="8"/>
+  <circle cx="76" cy="288" r="13" stroke="#fff3d7" stroke-width="8.5" stroke-dasharray="7 13.42"/>
+  <path d="M66 334H174L172 349H68Z" fill="#253c34"/>
+  <use href="#engine" x="90" y="342"/><use href="#engine" x="150" y="342"/>
+  <path d="M119 322V366" stroke="#0e2d2d" stroke-width="3"/>
+  <path d="M120 328L144 334L120 341Z" fill="#e83d20" stroke="#f9eac8" stroke-width="1"/>
+</svg>

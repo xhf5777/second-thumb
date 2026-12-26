@@ -1,0 +1,22 @@
+{
+  "name": "second-thumb",
+  "version": "1.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "Replay two-finger controls against an offline, pinned Knolo troubleshooting pack.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "verify": "node tools/verify.mjs",
+    "smoke": "node tools/smoke.mjs",
+    "build:pack": "node tools/build.mjs"
+  },
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "devDependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/mcp": "0.2.4",
+    "@knolo/core": "6.2.4"
+  }
+}

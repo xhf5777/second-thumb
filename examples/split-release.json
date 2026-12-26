@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "steps": [
+    {"type":"down","id":1,"pad":"port","captured":true,"seen":"P"},
+    {"type":"down","id":2,"pad":"starboard","captured":true,"seen":"PS"},
+    {"type":"up","id":2,"seen":"-"},
+    {"type":"up","id":1,"seen":"-"}
+  ]
+}

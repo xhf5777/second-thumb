@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "steps": [
+    {"type":"down","id":1,"pad":"port","captured":true,"seen":"P"},
+    {"type":"keydown","code":"KeyA","repeat":false,"seen":"P"},
+    {"type":"keydown","code":"KeyA","repeat":true,"seen":"P"},
+    {"type":"up","id":1,"seen":"-"},
+    {"type":"keyup","code":"KeyA","seen":"-"}
+  ]
+}

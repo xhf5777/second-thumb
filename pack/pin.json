@@ -1,0 +1,15 @@
+{
+  "ref": "xhf5777/second-thumb@1.0.0",
+  "sha256": "0db74aa387bd258e3a5833080c9893dce9a3accc0cb0604998f083daa512e088",
+  "stateRoot": "sha256-9b945c8552cd950dd77795db00a54c51fcc657999866124dde56bf8a85268e87",
+  "sources": {
+    "before-first-move": "3d44c36b26aeaa51a4a3da4cad0519f969df3d4d17e416c179cffbbda1ecc952",
+    "capture-refused": "4bccf0f28c7db4502e3e95c2b15026aa9897e06e7449c12bf52c7ed8e1e29307",
+    "capture-transfer": "77532cbea4f61123d8123765ee2932071b8f2b6109685e6881e5a78c20a6ba2a",
+    "focus-reset": "c38f81fe433c34f05b0de7b6c6ca2fe642d18d33ac641f0ef9e95bc19e32cec0",
+    "held-key": "84a414adc07d09d51a07ecb971d2cda6212950c230f01d8018433bbd8ec70b24",
+    "interrupted-stream": "8682451374b0e9fbc897aa6cd5a337a34d9b1f4f3b31ceff4bcc0ac02fb8c81c",
+    "shared-pad": "a5335e3f0747bacae79aad9fdcfde2775d3d1c8e6e371b948adc4ba89022661c",
+    "split-release": "32d63b3dd026154c733ca55323fb9584e38b3f38a5fc1f37fcbe2be622a16585"
+  }
+}

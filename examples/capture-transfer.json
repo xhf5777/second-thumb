@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "steps": [
+    {"type":"down","id":1,"pad":"starboard","captured":true,"seen":"S"},
+    {"type":"down","id":2,"pad":"port","captured":true,"seen":"PS"},
+    {"type":"got","id":2,"pad":"port","seen":"PS"},
+    {"type":"move","id":2,"captured":true,"seen":"PS"},
+    {"type":"lost","id":2,"pad":"port","captured":false,"seen":"PS"},
+    {"type":"up","id":2,"seen":"S"},
+    {"type":"up","id":1,"seen":"-"}
+  ]
+}
